@@ -1,0 +1,169 @@
+/* style.css */
+
+/* Global */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+}
+
+/* Card container */
+.card {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 24px;
+  max-width: 400px;
+  margin: 20px auto;
+}
+
+/* Headings */
+h2 {
+  margin: 0;
+  font-size: 1.8rem;
+  text-align: center;
+}
+
+h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+/* Paragraphs */
+p {
+  font-size: 0.9rem;
+  margin: 4px 0;
+}
+
+/* Input fields */
+input {
+  width: 100%;
+  padding: 10px 12px 10px 36px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+/* Buttons */
+button {
+  padding: 10px;
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Colors */
+.btn-blue {
+  background-color: #2563eb;
+  color: white;
+}
+
+.btn-green {
+  background-color: #16a34a;
+  color: white;
+}
+
+.btn-red {
+  background-color: #dc2626;
+  color: white;
+}
+
+/* Error message */
+.error {
+  background-color: #fee2e2;
+  color: #b91c1c;
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  margin-top: 4px;
+  text-align: center;
+}
+
+/* Small text */
+.small-text {
+  font-size: 0.8rem;
+  color: #555;
+  text-align: center;
+  margin-top: 8px;
+}
+
+/* Form labels */
+label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: bold;
+}
+
+/* Icon wrapper inside inputs */
+.input-icon {
+  position: relative;
+}
+
+.input-icon input {
+  padding-left: 30px;
+}
+
+.input-icon svg {
+  position: absolute;
+  top: 50%;
+  left: 8px;
+  transform: translateY(-50%);
+  width: 16px;
+  height: 16px;
+  color: #888;
+}
+
+/* Toggle password icon */
+.toggle-password {
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #888;
+}
+
+/* Dashboard layout */
+.dashboard {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.dashboard-card {
+  background-color: #f3f4f6;
+  padding: 16px;
+  border-radius: 8px;
+}
